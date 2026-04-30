@@ -1,0 +1,1 @@
+<h1>Dobrodošli na stranicu za raspored stolova gostiju</h1><p>Ulogirajte se ili registrirajte.</p><a href='login.php'>Prijava</a> | <a href='register.php'>Registracija</a>
